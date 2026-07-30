@@ -1,0 +1,19 @@
+# Never commit secrets or machine-specific artifacts
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+id_ecdsa*
+*_key
+*_key.pub
+known_hosts
+authorized_keys
+*.log
+*.tmp
+*.out
+
+# Windows / editor cruft
+Thumbs.db
+desktop.ini
+.vs/
+.vscode/
